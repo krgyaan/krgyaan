@@ -3,15 +3,6 @@
 
 ---
 
-### 👨‍💻 About Me
-
-- 🔭 Currently working on **NestJS + ReactJS + PostgreSQL** projects  
-- 🌱 Learning **AI/ML, LLMs, and applied system design**
-- 🧠 Strong focus on **backend architecture & scalable systems**
-- 💼 Portfolio: **https://gyaan.framer.website/**
-
----
-
 ### 🛠️ Tech Stack
 
 <p align="left">
@@ -28,5 +19,3 @@
 
 
 ---
-
-⭐️ *Always building. Always learning.*
