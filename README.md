@@ -15,6 +15,7 @@
 <div style="display: flex; justify-content: space-around;">
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=krgyaan&layout=compact&theme=tokyonight" height="170" />
   <img src="https://gh-readme-profile.vercel.app/api?username=krgyaan&theme=dark" height="170" />
+  <img src="https://streak-stats.demolab.com?user=krgyaan&theme=default&hide_border=true" alt="krgyaan's GitHub Stats" />
 </div>
 
 
