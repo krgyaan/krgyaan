@@ -13,8 +13,8 @@
 
 ### 📊 GitHub Stats
 <div style="display: flex; justify-content: space-around;">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=krgyaan&layout=compact&theme=tokyonight" height="170" />
-  <img src="https://gh-readme-profile.vercel.app/api?username=krgyaan&theme=dark" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=krgyaan&theme=default&show_icons=true&hide_border=true&count_private=true" alt="krgyaan's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krgyaan&theme=default&show_icons=true&hide_border=true&layout=compact" alt="krgyaan's GitHub Stats" />
   <img src="https://streak-stats.demolab.com?user=krgyaan&theme=default&hide_border=true" alt="krgyaan's GitHub Stats" />
 </div>
 
